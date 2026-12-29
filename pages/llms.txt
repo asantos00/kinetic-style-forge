@@ -1,0 +1,23 @@
+# Kinetic Style Forge
+
+> An agent skill that turns an original art direction into a separate interactive illustration skill, with drawing rules, an authored renderer, controls, and a way to test unseen subjects.
+
+Forge is a creator, not an image generator or a stock drawing kit. Installation includes the creator, templates, and tools only. Examples show the process in practice; they do not prove a new style is ready to ship.
+
+## Start here
+
+- [Quick start](https://asantos00.github.io/kinetic-style-forge/quickstart.md): Use the creator on a fresh brief and decide what to ship.
+- [Installation](https://asantos00.github.io/kinetic-style-forge/install.md): Choose Pages ZIP, GitHub, or APM.
+- [Creator-only ZIP](https://asantos00.github.io/kinetic-style-forge/kinetic-style-forge-creator.zip): Unpack and load `kinetic-style-forge/SKILL.md`.
+- [GitHub skill directory](https://github.com/asantos00/kinetic-style-forge/tree/main/.apm/skills/kinetic-style-forge): Install this directory only, or open its `SKILL.md`.
+- APM: `apm install asantos00/kinetic-style-forge --target agent-skills` deploys the skill to `.agents/skills/kinetic-style-forge/` in your project.
+- [Install manifest](https://asantos00.github.io/kinetic-style-forge/skill-manifest.json): Machine-readable install paths, entry point, and requirements.
+
+## See the method
+
+- [Guide and interactive teaching specimens](https://asantos00.github.io/kinetic-style-forge/)
+- [Selected Forge experiments](https://asantos00.github.io/kinetic-style-forge/experiments/)
+
+## Working rules for agents
+
+Ask what behavior and placement the output must serve. Build several original directions by varying construction, not just colour. Select one; create its renderer and test its interaction types before freezing. Give independent authors unseen written briefs. Separate input and geometry checks from blind visual judgement of recognition, cause, craft, and family coherence. Keep failures. Do not infer publication permission or generalize an evaluation beyond the tested scope.

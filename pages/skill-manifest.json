@@ -1,0 +1,26 @@
+{
+  "name": "kinetic-style-forge",
+  "description": "Create a standalone interactive illustration skill from a visual direction and test it on fresh subjects.",
+  "format": "agent-skill",
+  "package": {
+    "url": "https://asantos00.github.io/kinetic-style-forge/kinetic-style-forge-creator.zip",
+    "type": "zip",
+    "root": "kinetic-style-forge/",
+    "entryPoint": "SKILL.md",
+    "contents": ["SKILL.md", "references/", "scripts/", "templates/"]
+  },
+  "github": {
+    "repository": "https://github.com/asantos00/kinetic-style-forge",
+    "skillDirectory": ".apm/skills/kinetic-style-forge/",
+    "entryPoint": "SKILL.md"
+  },
+  "apm": {
+    "package": "asantos00/kinetic-style-forge",
+    "target": "agent-skills",
+    "skillDirectory": ".agents/skills/kinetic-style-forge/"
+  },
+  "documentation": "https://asantos00.github.io/kinetic-style-forge/quickstart.md",
+  "installation": "https://asantos00.github.io/kinetic-style-forge/install.md",
+  "requirements": { "nodeForCliTools": ">=22" },
+  "includesIllustrationKits": false
+}

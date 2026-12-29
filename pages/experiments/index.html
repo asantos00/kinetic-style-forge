@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Try two original interactive illustrations from the Kinetic Style Forge research archive: a cast-metal vise and a cut-paper lens cap.">
+  <title>Experiments — Kinetic Style Forge</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="./experiments.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header shell">
+    <a class="brand" href="../">Kinetic Style Forge</a>
+    <nav aria-label="Main">
+      <a href="../#method">The method</a>
+      <a href="./" aria-current="page">Experiments</a>
+    </nav>
+  </header>
+  <main class="shell" id="main">
+    <section class="experiment-intro" aria-labelledby="page-title">
+      <p class="eyebrow"><span class="mark" aria-hidden="true"></span> From the research archive</p>
+      <h1 id="page-title">Experiments from <em>the factory.</em></h1>
+      <p class="lede">Two manually authored studies made with the Forge method. Each fixes a drawing grammar, then tests whether it can make a particular movement clear.</p>
+    </section>
+
+    <div class="experiment-grid">
+      <article class="experiment-card" aria-labelledby="foundry-title">
+        <header>
+          <p class="eyebrow"><span class="section-index">01</span> / Foundry</p>
+          <h2 id="foundry-title">Bench Vise</h2>
+          <p>Cast iron and machined steel share a fixed orthographic stage. The screw turns as the moving jaw slides toward the fixed one.</p>
+          <div class="experiment-actions">
+            <a class="button primary" href="./foundry-vise/">Try the bench vise <span aria-hidden="true">↗</span></a>
+            <p class="experiment-meta">WebGL 2 for live 3D · still available</p>
+          </div>
+        </header>
+        <div class="pose-pair">
+          <figure>
+            <img src="./foundry-vise/rest.webp" width="240" height="155" alt="Red bench vise with a visible gap between its steel jaws.">
+            <figcaption>01 / Jaws open</figcaption>
+          </figure>
+          <figure>
+            <img src="./foundry-vise/answer.webp" width="240" height="155" alt="The same vise with its jaws meeting and its screw handle turned.">
+            <figcaption>02 / Jaws closed</figcaption>
+          </figure>
+        </div>
+        <div class="experiment-notes">
+          <p><strong>Calibration, not a transfer test.</strong> The archive measured jaw travel and screw rotation over five poses and captured 240&nbsp;px stills. It did not test blind recognition on new subjects.</p>
+        </div>
+      </article>
+
+      <article class="experiment-card" aria-labelledby="cutwork-title">
+        <header>
+          <p class="eyebrow"><span class="section-index">02</span> / Cutwork Relief</p>
+          <h2 id="cutwork-title">Swing-away Lens Cap</h2>
+          <p>Cut-paper silhouettes and shallow shadows do the work. The cap swings out from in front of the camera so the lens is visibly uncovered.</p>
+          <div class="experiment-actions">
+            <a class="button primary" href="./cutwork-lens-cap/">Try the lens cap <span aria-hidden="true">↗</span></a>
+            <p class="experiment-meta">Interactive SVG · no WebGL required</p>
+          </div>
+        </header>
+        <div class="pose-pair">
+          <figure>
+            <img src="./cutwork-lens-cap/rest.webp" width="760" height="499" alt="A blue paper camera with the circular cap covering its lens.">
+            <figcaption>01 / Lens covered</figcaption>
+          </figure>
+          <figure>
+            <img src="./cutwork-lens-cap/answer.webp" width="760" height="499" alt="The lens cap has swung down and to the right, leaving the lens exposed.">
+            <figcaption>02 / Lens exposed</figcaption>
+          </figure>
+        </div>
+        <div class="experiment-notes">
+          <p><strong>A revision, not a first-pass win.</strong> Two of three holdouts read clearly in blind review at 240&nbsp;px. The camera’s internal mask was the miss. Both follow-up reviewers understood this visible replacement, but its attachment was still unclear.</p>
+        </div>
+      </article>
+    </div>
+
+    <aside class="experiment-scope" aria-label="Scope of the evidence">
+      <p><strong>What these show.</strong> The live figures use the archived models and renderers. Position sliders, drag gestures and demo buttons let you compare the same poses. Separate browser checks exercised framing, controls and reduced motion.</p>
+      <p><strong>What they don’t show.</strong> These early pilots are not certified styles or proof of universal transfer. The blind reviews were run by model agents, not human participants. The studies are separate from the creator download.</p>
+    </aside>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-layout shell"><strong>Kinetic Style Forge</strong><a href="../">Back to the creator guide <span aria-hidden="true">↖</span></a></div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,8 @@
+{
+  "slug":"bench-vise", "title":"Bench Vise",
+  "description":"A red cast-iron vise, with serrated steel jaws and a visibly turning screw handle.",
+  "instruction":"Drag left or move the slider to turn the screw and close the jaws.",
+  "open":"Open", "closed":"Closed", "progress":"closed", "forward":"Close jaws", "reverse":"Open jaws",
+  "telltales":["paired steel jaws with a clear gap","round swivel base and mounting ear","sliding crossbar through the screw nose"],
+  "mechanics":{"jawGap":{"direction":-1,"minChange":0.9},"screwAngle":{"direction":1,"minChange":20}}
+}

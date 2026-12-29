@@ -1,0 +1,56 @@
+:root { color-scheme: light dark; }
+
+.experiment-intro { padding-block: clamp(2.6rem, 6vw, 4.8rem) clamp(1.7rem, 4vw, 2.8rem); }
+.experiment-intro .lede { max-width: 57ch; }
+.experiment-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.experiment-card { display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 12px; background: var(--card); overflow: hidden; }
+.experiment-card header, .experiment-notes { padding: clamp(1rem, 2.3vw, 1.4rem); }
+.experiment-card header { flex: 1; display: flex; flex-direction: column; }
+.experiment-card h2 { font-size: clamp(1.85rem, 3.4vw, 2.8rem); letter-spacing: -.05em; }
+.experiment-card header > p:not(.eyebrow) { margin: .65rem 0 0; color: var(--muted); }
+.experiment-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem .85rem; margin-top: auto; padding-top: 1rem; }
+.pose-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; border-block: 1px solid var(--line); background: var(--line); }
+.pose-pair figure { margin: 0; background: var(--card); }
+.pose-pair img { display: block; width: 100%; height: auto; aspect-ratio: 1.54; object-fit: cover; background: #eae0d2; }
+.pose-pair figcaption { padding: .55rem .65rem; color: var(--muted); font: 680 .72rem/1.35 var(--mono); }
+.experiment-notes > p { margin: 0; color: var(--muted); font-size: .9rem; }
+.experiment-notes strong, .experiment-scope strong { color: var(--ink); }
+.experiment-meta { margin: 0; color: var(--muted); font: .73rem/1.4 var(--mono); }
+.experiment-scope { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem 2rem; margin-block: clamp(1.8rem, 4.5vw, 3.2rem); padding-block: .95rem; border-block: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
+.experiment-scope p { margin: 0; }
+
+.study { width: min(840px, calc(100% - 44px)); margin: auto; padding-block: clamp(1.7rem, 4vw, 2.8rem) 2rem; }
+.study h1 { font-size: clamp(2.4rem, 7vw, 4.5rem); }
+.study-instruction { margin: .65rem 0 1.05rem; color: var(--muted); }
+.study-art { position: relative; aspect-ratio: var(--stage-ratio); overflow: hidden; border-radius: 10px 10px 0 0; background: #eae0d2; }
+.study-art img, .study-art svg, .study-art canvas { position: absolute; inset: 0; display: block; width: 100%; height: 100%; }
+.study-art img { object-fit: contain; }
+.study-art svg, .study-art canvas { cursor: ew-resize; touch-action: pan-y; }
+.study-art.foundry { --stage-ratio: 1.55; }
+.study-art.cutwork { --stage-ratio: 640/420; background: #f0e5cf; }
+.study-controls { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: .5rem 1.2rem; padding: 1rem; border: 1px solid var(--line); border-top: 0; border-radius: 0 0 10px 10px; background: var(--card); }
+.study-positions { display: grid; gap: .25rem; max-width: 28rem; }
+.study-positions label { font-size: .88rem; font-weight: 730; }
+.study-positions input { min-height: 36px; margin: 0; }
+.study-unavailable { grid-column: 1 / -1; margin: 0; color: var(--muted); font-size: .85rem; }
+.study-provenance { display: flex; flex-wrap: wrap; gap: .45rem 1rem; margin-top: 1rem; color: var(--muted); font-size: .82rem; }
+
+@supports (grid-template-rows: subgrid) {
+  @media (min-width: 701px) {
+    .experiment-grid { row-gap: 0; }
+    .experiment-card { display: grid; grid-row: span 3; grid-template-rows: subgrid; }
+  }
+}
+@media (max-width: 700px) {
+  .experiment-grid, .experiment-scope { grid-template-columns: 1fr; }
+}
+@media (max-width: 440px) {
+  .study { width: calc(100% - 32px); }
+  .study-controls { grid-template-columns: 1fr; align-items: start; }
+  .study-controls .button { justify-self: start; }
+}
+@media (prefers-color-scheme: dark) {
+  :root { --paper: #1f192a; --card: #2a2237; --ink: #fbf3ff; --muted: #d3c6df; --line: #5f516c; --violet: #ccb7ff; }
+  .primary { background: var(--violet); border-color: var(--violet); color: #281a43; }
+  .primary:hover { background: var(--ink); border-color: var(--ink); }
+}

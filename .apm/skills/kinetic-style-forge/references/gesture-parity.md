@@ -1,0 +1,15 @@
+# Separate the gesture engine from the visual grammar
+
+A single 0–1 scrubber is enough for some illustrations. It is not a substitute for direct selection, independent axes, or an impulse that returns while the pointer holds. Decide the input contract before authoring the figure. Reuse an existing gesture where possible. If the style's primitives can't make the resulting change legible at thumbnail size, treat that as a model/renderer limitation, not a reason to remap the brief to easier interactions.
+
+| Needed behavior | Select a shared gesture | What live QA must establish |
+|---|---|---|
+| Continuous physical angle | Vertical or horizontal axis with nonzero composed rest and leave reset | A point higher/lower changes the actual hinge, and leaving restores the thumbnail. |
+| Select a discrete landing or notch | Fixed screen-space destinations with spring travel | Every stationary anchor reaches its own step; supports and doors don't leave the frame. |
+| Free aiming or translating | Independent 2D coordinates, with explicitly chosen safe bounds and composed off-center rest if needed | Holding y fixed changes only x-linked motion; holding x fixed changes only y-linked motion. The renderer must also make a large enough, truthful difference visible. |
+| Pick a neighboring object with a ripple | Stable rest-pose hit area and distance-staggered per-item lift/splay | Each distinct anchor picks the intended item; neighboring response and leave actually work. |
+| A momentary kick | Local impulse or tap with decay even when the pointer is held | The physical change peaks then returns while selection and pointer remain unchanged. Freeze a short peak frame for visual comparison. |
+
+A proven example implementation is in the separately distributed **Gesture Style Lab** toolkit. It has a browser-free controller in `lib/gestures.js`, a fixed DOM stage in `lib/stage.js`, and three different boards in `lib/*-board.js`. The case model takes renderer-building primitives and returns `{pose, points?}`. `points` are normalized hit anchors derived from the resting object, not screen positions of moving parts. `pose(state)` applies only geometry and gives finite, physically meaningful metrics. The renderer supplies `{kit,surface,draw,resize,snapshot}`, and controls, accessibility, visibility, time and capture belong to the stage. To derive a fourth style, implement a new board from approved reference observations and test new objects; do not call recoloring a new renderer.
+
+For comparison with an established style, freeze common subject briefs before authoring and capture matched answer states, not attractive but unrelated poses. Separate recognition, action legibility, visual craft and live interaction. Keep the failed panels and rerun the same cases after a revision. A strictly scoped comparison requires a live pass and two reviewers who don't rate the new figure behind on any visual axis. Most importantly, don't claim that three style families or a small fixed reference panel prove universality.

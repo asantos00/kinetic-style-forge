@@ -1,0 +1,6 @@
+name: kinetic-style-forge
+version: 0.1.0
+description: Create and validate standalone interactive illustration skills from an art direction.
+includes:
+  - .apm/skills/kinetic-style-forge/
+dependencies: {}

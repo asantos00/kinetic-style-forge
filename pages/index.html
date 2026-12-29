@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Create a standalone skill for a coherent family of interactive illustrations. See two specimens and learn how to audition, build and test your own drawing grammar.">
+  <meta name="theme-color" content="#f6f4eb">
+  <title>Kinetic Style Forge — Make a skill that draws in one visual language</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%235034b7' d='M3 9 19 3l10 5v15l-16 6-10-5z'/%3E%3Cpath fill='none' stroke='%23f6f4eb' stroke-width='1.5' d='m3 9 10 5 16-6M13 14v15m6-12 5-2m-5 5 5-2'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./specimens.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header shell" id="top">
+    <a class="brand" href="./" aria-label="Kinetic Style Forge home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M3 9 19 3l10 5v15l-16 6-10-5z"/><path fill="none" stroke="#f6f4eb" stroke-width="1.5" d="m3 9 10 5 16-6M13 14v15m6-12 5-2m-5 5 5-2"/></svg>
+      Kinetic Style Forge
+    </a>
+    <nav aria-label="Main">
+      <a href="#specimens">Specimens</a>
+      <a href="./experiments/">Experiments</a>
+      <a href="#method">Method</a>
+      <a class="nav-install" href="#install">Install <span aria-hidden="true">↘</span></a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero shell" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="mark" aria-hidden="true"></span> The illustration-skill factory</p>
+        <h1 id="page-title">Make a skill that draws in <em>one visual language.</em></h1>
+        <p class="lede">Start with an art direction and a behavior to explain. Build a standalone skill with drawing rules, a renderer, and interaction patterns it can apply to new subjects.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="./kinetic-style-forge-creator.zip" download>Download the creator <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="#specimens">Try the specimens <span aria-hidden="true">↘</span></a>
+        </div>
+      </div>
+      <div class="hero-board" aria-hidden="true">
+        <div class="board-index"><span>FIELD GUIDE</span><span>FIG. 00</span></div>
+        <svg viewBox="0 0 440 298" focusable="false">
+          <path class="board-guide" d="M38 197 274 284M96 60l266 99M91 263l305-174m-284 65 144-82m-73 214L402 161m-282-44v127M322 49v163"/>
+          <g class="board-body">
+            <path fill="#413298" d="m103 215 136 53 130-74v-17l-135 52-131-31z"/>
+            <path fill="#ae9bfa" d="m103 198 139-79 127 58-130 74z"/>
+            <path fill="#6951cc" d="M239 251v17"/>
+            <path fill="#f79672" d="m148 176 91 37 83-47v-17l-85 28-89-18z"/>
+            <path fill="#ffdcbc" d="m148 159 84-48 90 38-83 47z"/>
+            <path fill="none" d="M239 196v17"/>
+            <path fill="#6951cc" d="m190 136 59 23 62-35v-34l-64 19-57-7z"/>
+            <path fill="#ae9bfa" d="M249 125v34l62-35V90z"/>
+            <path fill="#e3d8ff" d="m190 102 62-35 59 23-62 35z"/>
+            <path fill="none" d="m216 112 27 11m23 19 25-14"/>
+          </g>
+          <path class="board-trace" d="M119 144 153 126l-3 15m3-15-16-3M335 136v-32m-7 8 7-8 7 8"/>
+          <circle class="board-node" cx="103" cy="198" r="4"/><circle class="board-node" cx="311" cy="90" r="4"/><circle class="board-node" cx="239" cy="251" r="4"/>
+        </svg>
+        <div class="board-index board-caption"><span>One grammar, many drawings</span><span>01—03</span></div>
+      </div>
+    </section>
+
+    <aside class="scope shell" aria-label="Creator scope and method credit">
+      <p><strong>What you get:</strong> The creator skill, templates, scaffolder, and evaluation tools.</p>
+      <p><strong>What you don’t:</strong> An image generator, historical drawing kits, or a guarantee of visual quality.</p>
+      <p class="method-credit"><strong>Method credit:</strong> <a href="https://github.com/lucasmarkes/hairline/blob/034f4bf9902c6adcf3cf39d82f85e6010cb4e094/skills/hairline-create/concepts.md">Hairline by Lucas Marques</a> informed Forge’s approach to recognizable objects, meaningful gestures, and visual review. The <a href="https://github.com/asantos00/kinetic-style-forge/blob/main/references/method.md">pattern breakdown</a> explains what Forge learned from the pinned upstream work. Forge does not include Hairline’s runtime or artwork.</p>
+    </aside>
+
+    <section class="specimens section shell" id="specimens" aria-labelledby="specimens-title">
+      <div class="section-intro">
+        <div>
+          <p class="eyebrow"><span class="section-index">01</span> / Specimen bench</p>
+          <h2 id="specimens-title">Same grammar. <br>Different actions.</h2>
+        </div>
+        <p><strong>Folded Plate</strong> uses flat front faces, a fixed shallow extrusion, and dark seams at joints. Violet parts support; a coral part is what you move. These original teaching specimens are separate from the download, not a released style skill.</p>
+      </div>
+      <noscript><p class="noscript">Enable JavaScript to move the specimens. The rest poses and guide are available without it.</p></noscript>
+      <div class="specimen-grid">
+        <article class="specimen" aria-labelledby="rail-title">
+          <header class="specimen-heading"><h3 id="rail-title">Rail stop</h3><span class="tag">A / Bounded travel</span></header>
+          <div class="specimen-art">
+            <svg viewBox="0 0 520 254" role="img" aria-labelledby="rail-art-title rail-art-desc">
+              <title id="rail-art-title">Carriage on a guide rail</title>
+              <desc id="rail-art-desc">A coral carriage slides on a horizontal rail between two violet stops. The supports and base remain fixed.</desc>
+              <defs>
+                <g id="bench-base">
+                  <path class="floor" d="M60 231H424l41-23H101z"/>
+                  <path class="paint-top" d="M86 203l22-14h330l-22 14z"/>
+                  <path class="paint-face" d="M86 203h330v23H86z"/>
+                  <path class="paint-side" d="M416 203l22-14v23l-22 14z"/>
+                  <path class="seam" d="M99 216h25m257 0h21"/>
+                </g>
+                <g id="rail-post">
+                  <path class="paint-side" d="M154 118l12-8v81l-12 8z"/>
+                  <path class="paint-top" d="M130 118l12-8h24l-12 8z"/>
+                  <path class="paint-face" d="M130 118h24v81h-24z"/>
+                  <circle class="rivet" cx="142" cy="130" r="3"/><circle class="rivet" cx="142" cy="187" r="3"/>
+                </g>
+              </defs>
+              <path class="floor-line" d="M72 235h376"/>
+              <use href="#bench-base"/>
+              <use href="#rail-post"/>
+              <path class="paint-top" d="m146 143 12-8h222l-12 8z"/>
+              <path class="paint-face" d="M146 143h222v25H146z"/>
+              <path class="slot" d="M154 153h212v5H154z"/>
+              <g id="rail-carriage">
+                <path class="action-side" d="M220 126l12-8v50l-12 8z"/>
+                <path class="action-top" d="M154 126l12-8h66l-12 8z"/>
+                <path class="action-face" d="M154 126h66v50h-66z"/>
+                <path class="seam" d="M180 144v14m7-14v14m7-14v14"/>
+                <circle class="rivet" cx="164" cy="165" r="2.5"/><circle class="rivet" cx="210" cy="137" r="2.5"/>
+              </g>
+              <use href="#rail-post" transform="translate(236)"/>
+            </svg>
+          </div>
+          <div class="controls">
+            <div class="control-row">
+              <label for="rail-travel">Carriage travel</label>
+              <span class="readout" id="rail-readout" aria-hidden="true">0%</span>
+            </div>
+            <input id="rail-travel" type="range" min="0" max="100" value="0" aria-valuetext="0%, left stop" disabled>
+            <div class="end-labels" aria-hidden="true"><span>Left stop</span><span>Right stop</span></div>
+          </div>
+        </article>
+
+        <article class="specimen" aria-labelledby="barrier-title">
+          <header class="specimen-heading"><h3 id="barrier-title">Lift barrier</h3><span class="tag">B / Stable toggle</span></header>
+          <div class="specimen-art">
+            <svg viewBox="0 0 520 254" role="img" aria-labelledby="barrier-art-title barrier-art-desc">
+              <title id="barrier-art-title">Barrier on a pivot</title>
+              <desc id="barrier-art-desc">A coral arm pivots up from the left support to clear a space. When lowered, the tip rests on the right support.</desc>
+              <path class="floor-line" d="M72 235h376"/>
+              <use href="#bench-base"/>
+              <path class="paint-side" d="M176 136l12-8v63l-12 8zM380 168l12-8v31l-12 8z"/>
+              <path class="paint-top" d="M136 136l12-8h40l-12 8zM347 168l12-8h33l-12 8z"/>
+              <path class="paint-face" d="M136 136h40v63h-40zM347 168h33v31h-33z"/>
+              <path class="seam" d="M146 184h20m191-5h13"/>
+              <g id="barrier-sides">
+                <polygon class="action-top" points="151,145 352,145 364,137 163,137"/>
+                <polygon class="action-top" points="352,145 364,152 376,144 364,137"/>
+                <polygon class="action-side" points="364,152 364,168 376,160 376,144"/>
+              </g>
+              <g id="barrier-arm">
+                <polygon class="action-face" id="barrier-front" points="151,145 352,145 364,152 364,168 151,168"/>
+                <path class="seam" d="M178 157h22m130 0h21m-15-6-4 12m14-12-4 12"/>
+              </g>
+              <circle class="paint-side" cx="159" cy="157" r="8"/>
+              <circle class="rivet" cx="159" cy="157" r="3.5"/>
+            </svg>
+          </div>
+          <div class="controls barrier-controls">
+            <div class="control-row">
+              <button id="barrier-toggle" type="button" class="toggle" aria-pressed="false" disabled><span class="toggle-icon" aria-hidden="true">↗</span> Raise barrier</button>
+              <span class="readout" id="barrier-readout" aria-hidden="true">Down · blocked</span>
+            </div>
+            <p class="control-hint">Press again to lower. It stays where you leave it.</p>
+          </div>
+        </article>
+      </div>
+      <p class="bench-note"><strong>Try the difference:</strong> Stop the carriage halfway and reverse it. Then raise the barrier and let go. A slider promises a range of positions; a toggle promises two stable outcomes.</p>
+    </section>
+
+    <section class="method section shell" id="method" aria-labelledby="method-title">
+      <div class="section-intro">
+        <div>
+          <p class="eyebrow"><span class="section-index">02</span> / The method</p>
+          <h2 id="method-title">From brief to <br>tested skill.</h2>
+        </div>
+        <p>Give the creator a visual direction, a placement, and a short list of behaviors. Use original art direction or references you have permission to use. The goal is a rule set another author can follow, not one impressive drawing.</p>
+      </div>
+      <ol class="method-list">
+        <li><span class="step-number" aria-hidden="true">01</span><h3>Create the brief</h3><p>Say what should read at rest, what viewers should learn by acting, and where the result will appear. Pick at least two distinct interactions. Specify what’s out of scope.</p></li>
+        <li><span class="step-number" aria-hidden="true">02</span><h3>Audition the grammar</h3><p>Draw the same brief two or three different ways, not in two or three palettes. Compare the rest and answer poses. Pick a direction, then author its camera, marks, renderer, and two original calibration figures.</p></li>
+        <li><span class="step-number" aria-hidden="true">03</span><h3>Preflight and freeze</h3><p>Exercise every promised input kind through the real preview and demo. Check pointer, touch, keyboard, reduced motion, and the actual behavior. For bounded input, prove different ends, hold at the stop, and reverse without wrapping. Freeze the contract, renderer and shared stage after preflight passes.</p></li>
+        <li><span class="step-number" aria-hidden="true">04</span><h3>Run blind holdouts</h3><p>Give fresh authors at least three unseen text briefs covering all promised playbooks, without target art or peer answers. Ask blind readers, without captions, what moved, what caused it, and how the parts fit. Keep first-pass misses. Check the release record and claim only what the evidence supports.</p></li>
+      </ol>
+    </section>
+
+    <section class="spatial" aria-labelledby="spatial-title">
+      <div class="shell spatial-layout">
+        <div>
+          <p class="eyebrow"><span class="section-index">03</span> / Measurement</p>
+          <h2 id="spatial-title">Measure the places that can break.</h2>
+          <p>Declare the expected projection, overlap order, or contact before you inspect the result. Measure witnesses in the rendered frame or actual renderer at rest, at the answer, and at a risky in-between pose.</p>
+          <p>Use <code>check-spatial.mjs</code> to compare the supplied points, bounds and order, or gaps against those expectations. See <code>references/spatial-holdouts.md</code> in the creator for the evidence format. The tool checks your measurements, not whether the image looks convincing.</p>
+        </div>
+        <div class="witness">
+          <p class="eyebrow">A / Rail stop witness</p>
+          <p>Track the carriage’s top-left front corner in the 520-unit artboard. It should stay on one horizontal line.</p>
+          <table>
+            <caption>Expected coordinates (SVG units)</caption>
+            <thead><tr><th scope="col">Pose</th><th scope="col">Travel</th><th scope="col">Corner (x, y)</th></tr></thead>
+            <tbody><tr><th scope="row">Left stop</th><td>0%</td><td>154, 126</td></tr><tr><th scope="row">Midpoint</th><td>50%</td><td>227, 126</td></tr><tr><th scope="row">Right stop</th><td>100%</td><td>300, 126</td></tr></tbody>
+          </table>
+          <p class="witness-note">At the right stop, also check that the front right edge meets the stop at x = 366. Screen contact is not proof of contact in depth.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="install section shell" id="install" aria-labelledby="install-title">
+      <div class="section-intro">
+        <div>
+          <p class="eyebrow"><span class="section-index">04</span> / Quick start</p>
+          <h2 id="install-title">Make your <br>first draft.</h2>
+        </div>
+        <p>Install the creator via the Pages ZIP, GitHub, or APM. None includes the showcase, prebuilt artwork, or a default renderer. Use Node.js 22 or newer for the command-line tools. <a href="./quickstart.md">Read the short guide</a> or <a href="./install.md">choose an install method</a>.</p>
+      </div>
+      <div class="install-grid">
+        <div class="install-steps">
+          <h3>Install and scaffold</h3>
+          <ol>
+            <li><a href="./kinetic-style-forge-creator.zip" download>Download the creator ZIP</a> and unpack it. Put the <code>kinetic-style-forge</code> folder in your agent’s skills location or point your agent at its <code>SKILL.md</code>. Prefer <a href="./install.md">GitHub or APM</a>? Use the same creator from the public repository.</li>
+            <li>Optionally scaffold your child from the directory that contains the unpacked folder:</li>
+          </ol>
+          <pre><code>FORGE=./kinetic-style-forge
+node "$FORGE/scripts/scaffold-style.mjs" my-style ./my-style</code></pre>
+          <p>After preflight, freeze, and holdouts, check your evidence from the same directory:</p>
+          <pre><code>node "$FORGE/scripts/check-release.mjs" ./my-style</code></pre>
+          <p>A pass verifies the required record. People still judge the art and what it explains.</p>
+        </div>
+        <div class="starter">
+          <p class="eyebrow">A brief to paste into your agent</p>
+          <blockquote><p>Use Kinetic Style Forge to create a standalone illustration skill for a repair guide, with figures around 280px wide. Start from an original art direction: think layered cut paper, with no imported artwork. Audition two different ways to draw a moving depth stop and pause for my choice of direction. Make the rest pose legible without labels. Calibrate bounded travel and a stable toggle on different subjects. Keep holdout briefs out of calibration and don’t call it released until the tests are recorded.</p></blockquote>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-layout"><strong>Kinetic Style Forge</strong><span><a href="./llms.txt">LLM guide</a> · <a href="./skill-manifest.json">Install manifest</a></span><a href="#top">Back to top <span aria-hidden="true">↑</span></a></div>
+  </footer>
+</body>
+</html>

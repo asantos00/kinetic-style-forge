@@ -1,0 +1,10 @@
+{
+  "name": "unapproved-study",
+  "status": "audition",
+  "references": [],
+  "render": { "medium": "", "plane": "", "primitives": [], "paintRoles": [], "occlusion": "", "forbidden": [] },
+  "composition": { "rest": "", "telltales": [], "smallWidth": 240 },
+  "motion": { "stageEntry": "", "hitSpace": "", "playbooks": [], "limits": "", "reduced": "", "offscreen": "" },
+  "input": { "pointer": "", "keyboard": "", "touch": "" },
+  "fixtures": []
+}
