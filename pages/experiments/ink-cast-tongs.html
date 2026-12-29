@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Press and hold a screen-print-inspired drawing of spring kitchen tongs to close its jaws.">
+  <title>Spring Kitchen Tongs — Ink Cast · Style Lathe</title>
+  <link rel="stylesheet" href="../../style.css">
+  <link rel="stylesheet" href="../experiments.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header shell">
+    <a class="brand" href="../../">Style Lathe</a>
+    <nav aria-label="Main"><a href="../">← Experiments</a></nav>
+  </header>
+  <main class="study" id="main">
+    <p class="eyebrow"><span class="mark" aria-hidden="true"></span> Archive study / Ink Cast</p>
+    <h1>Spring Kitchen Tongs</h1>
+    <p class="study-instruction">Near-black ink on warm paper. Vermilion marks the moving jaw as it moves toward the fixed one.</p>
+    <div id="scene">
+      <div class="study-art ink-cast"><img src="./rest.png" width="448" height="336" alt="Spring tongs at rest, with a red upper jaw held open above the lower jaw."></div>
+      <p class="study-instruction">Still view shown. Enable JavaScript to squeeze the tongs.</p>
+    </div>
+    <footer class="study-provenance"><a href="../">Compare the stills and read the study notes</a></footer>
+  </main>
+  <script type="module">
+    import figure from './examples/tongs.mjs';
+    import { mountStage } from './renderer/stage.mjs';
+
+    mountStage(document.getElementById('scene'), figure);
+  </script>
+</body>
+</html>

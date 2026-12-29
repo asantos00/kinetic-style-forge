@@ -58,6 +58,24 @@ await stageStudy({
   },
 });
 
+const threadwork = 'experiments/threadwork';
+const inkCast = 'experiments/ink-cast';
+for (const [target, source] of Object.entries({
+  'threadwork-pressure/index.html': 'pages/experiments/threadwork-pressure.html',
+  'threadwork-pressure/queue.webp': 'pages/experiments/posters/threadwork-pressure-queue.webp',
+  'threadwork-pressure/retry.webp': 'pages/experiments/posters/threadwork-pressure-retry.webp',
+  'threadwork-pressure/examples/pressure.mjs': `${threadwork}/examples/pressure.mjs`,
+  'threadwork-pressure/lib/pressure-engine.js': `${threadwork}/lib/pressure-engine.js`,
+  'threadwork-pressure/lib/pressure-preview.js': `${threadwork}/lib/pressure-preview.js`,
+  'threadwork-pressure/lib/threadwork-board.js': `${threadwork}/lib/threadwork-board.js`,
+  'ink-cast-tongs/index.html': 'pages/experiments/ink-cast-tongs.html',
+  'ink-cast-tongs/rest.png': 'pages/experiments/posters/ink-cast-tongs-rest.png',
+  'ink-cast-tongs/squeezed.png': 'pages/experiments/posters/ink-cast-tongs-squeezed.png',
+  'ink-cast-tongs/examples/tongs.mjs': `${inkCast}/examples/tongs.mjs`,
+  'ink-cast-tongs/renderer/ink.mjs': `${inkCast}/renderer/ink.mjs`,
+  'ink-cast-tongs/renderer/stage.mjs': `${inkCast}/renderer/stage.mjs`,
+})) await copy(source, target);
+
 async function stageStudy(study) {
   const { slug, family, figure, renderer, runtime, mount, options, surface, poster, fallbackText, files, license } = study;
   for (const [target, source] of Object.entries({ ...files, 'model.js': `${figure}/model.js`, 'lib/runtime.js': runtime })) {

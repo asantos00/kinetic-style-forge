@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Run an embroidered conveyor, slow or stop arrivals, and follow a marked parcel through a retry loop.">
+  <title>Conveyor with a Retry Loop — Threadwork · Style Lathe</title>
+  <link rel="stylesheet" href="../../style.css">
+  <link rel="stylesheet" href="../experiments.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header shell">
+    <a class="brand" href="../../">Style Lathe</a>
+    <nav aria-label="Main"><a href="../">← Experiments</a></nav>
+  </header>
+  <main class="study" id="main">
+    <p class="eyebrow"><span class="mark" aria-hidden="true"></span> Archive study / Threadwork</p>
+    <h1>Conveyor with a Retry Loop</h1>
+    <p class="study-instruction">Start with fast arrivals. When the queue fills, stop arrivals and see what keeps moving. Follow the striped parcel around the stitched return track.</p>
+    <div id="machine">
+      <div id="scene" class="study-art threadwork" role="img" aria-label="An embroidered conveyor with a work station and an upper return track."><img src="./retry.webp" width="450" height="295" alt=""></div>
+      <div class="study-controls pressure-controls">
+        <p class="study-unavailable" id="fallback">Still view of the retry loop. Enable JavaScript to run the conveyor.</p>
+        <div id="pressure-panel" hidden>
+          <fieldset>
+            <legend>Arrival rate</legend>
+            <label><input type="radio" name="speed" value="fast" checked> Fast</label>
+            <label><input type="radio" name="speed" value="slow"> Slow</label>
+            <label><input type="radio" name="speed" value="paused"> Stop arrivals</label>
+          </fieldset>
+          <div class="pressure-actions">
+            <button id="play-pressure" class="button primary" type="button">Run</button>
+            <button id="step-pressure" class="button" type="button">Advance 1 second</button>
+            <button id="reset-pressure" class="button" type="button">Reset</button>
+          </div>
+          <p id="pressure-count" class="experiment-meta"></p>
+          <p id="pressure-status" class="study-unavailable" role="status"></p>
+        </div>
+      </div>
+    </div>
+    <footer class="study-provenance"><a href="../">Compare the stills and read the study notes</a></footer>
+  </main>
+  <script type="module" src="./lib/pressure-preview.js"></script>
+</body>
+</html>

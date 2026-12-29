@@ -41,7 +41,7 @@ Style Lathe is **not a drawing kit or a one-click image generator**. The method 
 
 ## Curated showcase, not a drawing kit
 
-[Try the Foundry Bench Vise and the Cutwork Swing-away Lens Cap](https://asantos00.github.io/style-lathe/experiments/). The vise shows one moving mechanism on a fixed stage; the lens cap shows a revision after a blind-review miss. These are authored studies, not validated child skills. The blind visual pilots used model-agent reviewers, not human participants.
+[Try four original live studies](https://asantos00.github.io/style-lathe/experiments/): the Foundry Bench Vise, Cutwork Swing-away Lens Cap, Threadwork Conveyor with a Retry Loop, and Ink Cast Spring Kitchen Tongs. These are authored studies, not validated child skills. The blind visual pilots used model-agent reviewers, not human participants.
 
 ![Foundry Bench Vise calibration specimen, with cast red housing, machined jaws and a visible screw handle](experiments/foundry-figure/examples/vise/poster.webp)
 

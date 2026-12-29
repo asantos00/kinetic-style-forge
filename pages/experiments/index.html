@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Try two original interactive illustrations from the Style Lathe research archive: a cast-metal vise and a cut-paper lens cap.">
+  <meta name="description" content="Try four original interactive illustrations from the Style Lathe research archive: a bench vise, lens cap, embroidered conveyor and screen-printed tongs.">
   <title>Experiments — Style Lathe</title>
   <link rel="stylesheet" href="../style.css">
   <link rel="stylesheet" href="./experiments.css">
@@ -21,7 +21,7 @@
     <section class="experiment-intro" aria-labelledby="page-title">
       <p class="eyebrow"><span class="mark" aria-hidden="true"></span> From the research archive</p>
       <h1 id="page-title">Experiments from <em>the factory.</em></h1>
-      <p class="lede">Two manually authored studies made with the Style Lathe method. Each fixes a drawing grammar, then tests whether it can make a particular movement clear.</p>
+      <p class="lede">Four original studies made with the Style Lathe method, from a single hinge to a conveyor you can interrupt while it runs.</p>
     </section>
 
     <div class="experiment-grid">
@@ -74,10 +74,60 @@
           <p><strong>A revision, not a first-pass win.</strong> Two of three holdouts read clearly in blind review at 240&nbsp;px. The camera’s internal mask was the miss. Both follow-up reviewers understood this visible replacement, but its attachment was still unclear.</p>
         </div>
       </article>
+
+      <article class="experiment-card" aria-labelledby="threadwork-title">
+        <header>
+          <p class="eyebrow"><span class="section-index">03</span> / Threadwork</p>
+          <h2 id="threadwork-title">Conveyor with a Retry Loop</h2>
+          <p>Embroidery on blue-green cloth. Change the arrival rate while the machine runs and follow the striped parcel around the return track.</p>
+          <div class="experiment-actions">
+            <a class="button primary" href="./threadwork-pressure/">Run the conveyor <span aria-hidden="true">↗</span></a>
+            <p class="experiment-meta">Interactive SVG · run, pause or step</p>
+          </div>
+        </header>
+        <div class="pose-pair">
+          <figure>
+            <img src="./threadwork-pressure/queue.webp" width="450" height="295" loading="lazy" alt="Five stitched parcels queue on the lower conveyor behind the service station.">
+            <figcaption>01 / Queue full</figcaption>
+          </figure>
+          <figure>
+            <img src="./threadwork-pressure/retry.webp" width="450" height="295" loading="lazy" alt="A striped rose parcel moves along the upper return track above the main conveyor.">
+            <figcaption>02 / Parcel returning</figcaption>
+          </figure>
+        </div>
+        <div class="experiment-notes">
+          <p><strong>Live arrivals, scripted rejection.</strong> Both model readers followed the marked parcel around the loop in the stills. Neither could tell why it was rejected: the simulation always retries the second parcel once.</p>
+        </div>
+      </article>
+
+      <article class="experiment-card" aria-labelledby="ink-cast-title">
+        <header>
+          <p class="eyebrow"><span class="section-index">04</span> / Ink Cast</p>
+          <h2 id="ink-cast-title">Spring Kitchen Tongs</h2>
+          <p>Near-black screen print on warm paper. Hold the handles to bring the vermilion jaw down, then release to let it spring back.</p>
+          <div class="experiment-actions">
+            <a class="button primary" href="./ink-cast-tongs/">Squeeze the tongs <span aria-hidden="true">↗</span></a>
+            <p class="experiment-meta">Interactive SVG · press and hold</p>
+          </div>
+        </header>
+        <div class="pose-pair ink-cast">
+          <figure>
+            <img src="./ink-cast-tongs/rest.png" width="448" height="336" loading="lazy" alt="Dark tongs form an open wedge, with a red upper jaw above the lower jaw.">
+            <figcaption>01 / Jaws apart</figcaption>
+          </figure>
+          <figure>
+            <img src="./ink-cast-tongs/squeezed.png" width="448" height="336" loading="lazy" alt="The red jaw has closed toward the fixed lower jaw at the same pivot.">
+            <figcaption>02 / Tongs squeezed</figcaption>
+          </figure>
+        </div>
+        <div class="experiment-notes">
+          <p><strong>Calibration, not a transfer test.</strong> The archive checked projected jaw positions, paint order and browser gestures. Those checks did not establish physical contact.</p>
+        </div>
+      </article>
     </div>
 
     <aside class="experiment-scope" aria-label="Scope of the evidence">
-      <p><strong>What these show.</strong> The live figures use the archived models and renderers. Position sliders, drag gestures and demo buttons let you compare the same poses. Separate browser checks exercised framing, controls and reduced motion.</p>
+      <p><strong>What these show.</strong> The live figures use the archived models and renderers. Try a slider, hold a handle, or see what keeps moving when you stop arrivals.</p>
       <p><strong>What they don’t show.</strong> These early pilots are not certified styles or proof of universal transfer. The blind reviews were run by model agents, not human participants. The studies are separate from the creator download.</p>
     </aside>
   </main>
