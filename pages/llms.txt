@@ -13,6 +13,8 @@ Forge is a creator, not an image generator or a stock drawing kit. Installation 
 - APM: `apm install asantos00/kinetic-style-forge --target agent-skills` deploys the skill to `.agents/skills/kinetic-style-forge/` in your project.
 - [Install manifest](https://asantos00.github.io/kinetic-style-forge/skill-manifest.json): Machine-readable install paths, entry point, and requirements.
 
+To install in the current project, run `npx skills add https://github.com/asantos00/kinetic-style-forge --skill kinetic-style-forge`. Use the project's configured agent target, or ask the user which target they want if it is unclear. Load the installed `SKILL.md` and ask the user for a visual direction and a behavior to illustrate. Use the ZIP only for offline/manual installation.
+
 ## See the method
 
 - [Guide and interactive teaching specimens](https://asantos00.github.io/kinetic-style-forge/)

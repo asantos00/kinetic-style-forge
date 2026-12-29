@@ -10,11 +10,23 @@
 
 ## Install the creator
 
-- **Pages ZIP:** [Download the creator](https://asantos00.github.io/kinetic-style-forge/kinetic-style-forge-creator.zip), unzip it, and put the `kinetic-style-forge/` folder in your agent’s configured skills directory or point the agent at its `SKILL.md`.
-- **GitHub:** Run `git clone --depth 1 https://github.com/asantos00/kinetic-style-forge.git`. Use only the checkout’s [`.apm/skills/kinetic-style-forge/`](.apm/skills/kinetic-style-forge/) folder as above; don’t install the entire checkout as a skill.
-- **APM:** From the project using the skill, run `apm install asantos00/kinetic-style-forge --target agent-skills`. This deploys to `.agents/skills/kinetic-style-forge/`; choose a different [APM target](https://microsoft.github.io/apm/reference/targets-matrix/) if your agent uses another location.
+Paste this into your coding agent:
 
-The [installation guide](https://asantos00.github.io/kinetic-style-forge/install.md) also covers the optional local ZIP installer. All three paths install the same [Agent Skill](https://agentskills.io/specification): `SKILL.md`, `references/`, `scripts/`, and `templates/`. Use Node.js 22+ for the tools. There is no background service or package-manager dependency. Optional browser probes use separately installed Playwright and Chromium.
+> Install the kinetic-style-forge skill from https://github.com/asantos00/kinetic-style-forge into this project using the skills CLI. Use this project’s agent target, or ask me if it isn’t clear. Then load the skill and ask what I want to illustrate and what it should look like.
+
+Or run the standard [skills CLI](https://github.com/vercel-labs/skills) from the project directory:
+
+```sh
+npx skills add https://github.com/asantos00/kinetic-style-forge --skill kinetic-style-forge
+```
+
+Other installs:
+
+- **Offline ZIP:** [Download the creator](https://asantos00.github.io/kinetic-style-forge/kinetic-style-forge-creator.zip), unzip it, and put the `kinetic-style-forge/` folder in your agent’s configured skills directory or point the agent at its `SKILL.md`.
+- **GitHub:** Run `git clone --depth 1 https://github.com/asantos00/kinetic-style-forge.git`. Use only the checkout’s [`.apm/skills/kinetic-style-forge/`](.apm/skills/kinetic-style-forge/) folder as above; don’t install the entire checkout as a skill.
+- **APM:** From the project using the skill, run `apm install 'asantos00/kinetic-style-forge#v0.1.0' --target agent-skills`. This deploys to `.agents/skills/kinetic-style-forge/`; choose a different [APM target](https://microsoft.github.io/apm/reference/targets-matrix/) if your agent uses another location.
+
+The [installation guide](https://asantos00.github.io/kinetic-style-forge/install.md) also covers the optional local ZIP installer. These paths install the same [Agent Skill](https://agentskills.io/specification): `SKILL.md`, `references/`, `scripts/`, and `templates/`. Use Node.js 22+ for the tools. There is no background service or package-manager dependency. Optional browser probes use separately installed Playwright and Chromium.
 
 ## Create a style skill
 

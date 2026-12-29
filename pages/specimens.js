@@ -82,3 +82,24 @@ barrierToggle.addEventListener('click', () => {
 reducedMotion.addEventListener('change', settleBarrier);
 renderBarrier(0);
 barrierToggle.disabled = false;
+
+const copyStatus = document.querySelector('#copy-status');
+for (const button of document.querySelectorAll('[data-copy]')) {
+  const source = document.getElementById(button.dataset.copy);
+  if (!source || !copyStatus) continue;
+  button.hidden = false;
+  button.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(source.textContent.trim());
+      copyStatus.textContent = 'Copied.';
+    } catch {
+      const selection = window.getSelection();
+      if (!selection) return;
+      const range = document.createRange();
+      range.selectNodeContents(source);
+      selection.removeAllRanges();
+      selection.addRange(range);
+      copyStatus.textContent = 'Text selected. Copy it using your browser or keyboard.';
+    }
+  });
+}

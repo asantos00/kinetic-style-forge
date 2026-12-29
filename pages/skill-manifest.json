@@ -14,8 +14,11 @@
     "skillDirectory": ".apm/skills/kinetic-style-forge/",
     "entryPoint": "SKILL.md"
   },
+  "skillsCli": {
+    "command": "npx skills add https://github.com/asantos00/kinetic-style-forge --skill kinetic-style-forge"
+  },
   "apm": {
-    "package": "asantos00/kinetic-style-forge",
+    "package": "asantos00/kinetic-style-forge#v0.1.0",
     "target": "agent-skills",
     "skillDirectory": ".agents/skills/kinetic-style-forge/"
   },
