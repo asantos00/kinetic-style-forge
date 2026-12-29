@@ -11,7 +11,7 @@ const doc = readFileSync(new URL('../references/spatial-holdouts.md', import.met
 const example = () => JSON.parse(doc.match(/```json\n([\s\S]*?)\n```/)[1]);
 const poses = () => [{ id: 'rest', at: 0 }, { id: 'between', at: 0.4 }, { id: 'answer', at: 1 }];
 function run(evidence) {
-  const dir = mkdtempSync(join(tmpdir(), 'kinetic-spatial-'));
+  const dir = mkdtempSync(join(tmpdir(), 'style-lathe-spatial-'));
   try {
     const path = join(dir, 'measurements.json');
     writeFileSync(path, typeof evidence === 'string' ? evidence : JSON.stringify(evidence));

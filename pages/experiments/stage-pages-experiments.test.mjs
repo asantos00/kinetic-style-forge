@@ -20,23 +20,40 @@ async function listFiles(directory, prefix = '') {
 }
 
 test('stage-pages publishes only the guide, creator and the two curated studies', async t => {
-  const scratch = await mkdtemp(join(tmpdir(), 'forge-pages-experiments-'));
+  const scratch = await mkdtemp(join(tmpdir(), 'style-lathe-pages-experiments-'));
   t.after(() => rm(scratch, { recursive: true, force: true }));
   const site = join(scratch, 'site');
   const output = join(site, 'experiments');
+  const archive = 'style-lathe-creator.zip';
   const run = () => spawnSync('bash', [stagePages, site], { cwd: scratch, encoding: 'utf8' });
   const result = run();
   assert.equal(result.status, 0, result.stderr);
   assert.deepEqual((await readdir(site)).sort(), [
-    'experiments', 'index.html', 'install-skill.py', 'install.md', 'kinetic-style-forge-creator.zip',
-    'llms.txt', 'quickstart.md', 'skill-manifest.json', 'specimens.js', 'style.css',
+    'experiments', 'index.html', 'install-skill.py', 'install.md', 'llms.txt', 'quickstart.md',
+    'skill-manifest.json', 'specimens.js', archive, 'style.css',
   ]);
+  const home = await readFile(join(site, 'index.html'), 'utf8');
+  const manifest = JSON.parse(await readFile(join(site, 'skill-manifest.json'), 'utf8'));
+  assert.ok(home.includes('<title>Style Lathe — A factory for illustration styles</title>'));
+  assert.ok(home.includes('<h3>Folded Plate</h3>'));
+  assert.equal(manifest.name, 'style-lathe');
+  assert.equal(manifest.package.url, `https://asantos00.github.io/style-lathe/${archive}`);
+  assert.equal(manifest.github.repository, 'https://github.com/asantos00/style-lathe');
+  assert.equal(manifest.github.skillDirectory, '.apm/skills/style-lathe/');
+  assert.equal(manifest.skillsCli.command, 'npx skills add https://github.com/asantos00/style-lathe --skill style-lathe');
+  assert.equal(manifest.apm.package, 'asantos00/style-lathe#v0.2.0');
+  assert.equal(manifest.apm.skillDirectory, '.agents/skills/style-lathe/');
+  assert.ok(home.includes(`href="./${archive}"`));
+  assert.ok(home.includes(manifest.skillsCli.command));
+  assert.ok(home.includes(`apm install '${manifest.apm.package}' --target ${manifest.apm.target}`));
   const extracted = join(scratch, 'extracted');
-  const unzip = spawnSync('python3', ['-m', 'zipfile', '-e', join(site, 'kinetic-style-forge-creator.zip'), extracted], { encoding: 'utf8' });
+  const unzip = spawnSync('python3', ['-m', 'zipfile', '-e', join(site, archive), extracted], { encoding: 'utf8' });
   assert.equal(unzip.status, 0, unzip.stderr);
-  assert.deepEqual(await readdir(extracted), ['kinetic-style-forge']);
-  const packaged = join(extracted, 'kinetic-style-forge');
-  const canonical = fileURLToPath(new URL('.apm/skills/kinetic-style-forge/', repo));
+  assert.equal(manifest.package.root, 'style-lathe/');
+  assert.deepEqual(await readdir(extracted), ['style-lathe']);
+  const packaged = join(extracted, manifest.package.root);
+  assert.deepEqual(await readdir(new URL('.apm/skills/', repo)), ['style-lathe']);
+  const canonical = fileURLToPath(new URL(manifest.github.skillDirectory, repo));
   const skillFiles = await listFiles(canonical);
   assert.deepEqual(await listFiles(packaged), skillFiles);
   for (const file of skillFiles) {
@@ -77,9 +94,14 @@ test('stage-pages publishes only the guide, creator and the two curated studies'
     assert.deepEqual(await readFile(join(output, file)), await readFile(new URL(original, repo)), file);
   }
   const gallery = await readFile(join(output, 'index.html'), 'utf8');
-  for (const slug of ['foundry-vise', 'cutwork-lens-cap']) {
+  assert.ok(gallery.includes('<title>Experiments — Style Lathe</title>'));
+  for (const [slug, study] of [
+    ['foundry-vise', 'Bench Vise — Foundry'],
+    ['cutwork-lens-cap', 'Swing-away Lens Cap — Cutwork Relief'],
+  ]) {
     assert.ok(gallery.includes(`href="./${slug}/"`));
     const html = await readFile(join(output, slug, 'index.html'), 'utf8');
+    assert.ok(html.includes(`<title>${study} · Style Lathe</title>`));
     assert.ok(html.includes('href="../../style.css"'));
     assert.ok(!html.includes(scratch));
   }

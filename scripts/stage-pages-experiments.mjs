@@ -73,14 +73,14 @@ async function stageStudy(study) {
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="${esc(description)}">
-  <title>${esc(title)} — ${family} · Kinetic Style Forge</title>
+  <title>${esc(title)} — ${family} · Style Lathe</title>
   <link rel="stylesheet" href="../../style.css">
   <link rel="stylesheet" href="../experiments.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header shell">
-    <a class="brand" href="../../">Kinetic Style Forge</a>
+    <a class="brand" href="../../">Style Lathe</a>
     <nav aria-label="Main"><a href="../">← Experiments</a></nav>
   </header>
   <main class="study" id="main">

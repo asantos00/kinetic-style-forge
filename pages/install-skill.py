@@ -8,7 +8,7 @@ import stat
 import zipfile
 from pathlib import Path
 
-NAME = "kinetic-style-forge"
+NAME = "style-lathe"
 PART = re.compile(r"[a-zA-Z0-9][a-zA-Z0-9._-]*\Z")
 DIRS = {"references", "scripts", "templates"}
 REQUIRED = {"SKILL.md", "scripts/scaffold-style.mjs", "templates/style-contract.json"}
@@ -41,7 +41,7 @@ def contents(archive):
         if not folder:
             payload[rel] = archive.read(item)
     if not REQUIRED.issubset(payload):
-        raise ValueError("not a complete Kinetic Style Forge creator package")
+        raise ValueError("not a complete Style Lathe creator package")
     return payload
 
 

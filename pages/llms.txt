@@ -1,24 +1,24 @@
-# Kinetic Style Forge
+# Style Lathe
 
-> An agent skill that turns an original art direction into a separate interactive illustration skill, with drawing rules, an authored renderer, controls, and a way to test unseen subjects.
+> A factory for illustration styles. This agent skill turns an original art direction into a separate interactive illustration skill, with drawing rules, an authored renderer, controls, and a way to test unseen subjects.
 
-Forge is a creator, not an image generator or a stock drawing kit. Installation includes the creator, templates, and tools only. Examples show the process in practice; they do not prove a new style is ready to ship.
+Style Lathe is a creator, not an image generator or a stock drawing kit. Installation includes the creator, templates, and tools only. Examples show the process in practice; they do not prove a new style is ready to ship.
 
 ## Start here
 
-- [Quick start](https://asantos00.github.io/kinetic-style-forge/quickstart.md): Use the creator on a fresh brief and decide what to ship.
-- [Installation](https://asantos00.github.io/kinetic-style-forge/install.md): Choose Pages ZIP, GitHub, or APM.
-- [Creator-only ZIP](https://asantos00.github.io/kinetic-style-forge/kinetic-style-forge-creator.zip): Unpack and load `kinetic-style-forge/SKILL.md`.
-- [GitHub skill directory](https://github.com/asantos00/kinetic-style-forge/tree/main/.apm/skills/kinetic-style-forge): Install this directory only, or open its `SKILL.md`.
-- APM: `apm install asantos00/kinetic-style-forge --target agent-skills` deploys the skill to `.agents/skills/kinetic-style-forge/` in your project.
-- [Install manifest](https://asantos00.github.io/kinetic-style-forge/skill-manifest.json): Machine-readable install paths, entry point, and requirements.
+- [Quick start](https://asantos00.github.io/style-lathe/quickstart.md): Use the creator on a fresh brief and decide what to ship.
+- [Installation](https://asantos00.github.io/style-lathe/install.md): Choose Pages ZIP, GitHub, or APM.
+- [Creator-only ZIP](https://asantos00.github.io/style-lathe/style-lathe-creator.zip): Unpack and load `style-lathe/SKILL.md`.
+- [GitHub skill directory](https://github.com/asantos00/style-lathe/tree/main/.apm/skills/style-lathe): Install this directory only, or open its `SKILL.md`.
+- APM: `apm install 'asantos00/style-lathe#v0.2.0' --target agent-skills` deploys the skill to `.agents/skills/style-lathe/` in your project.
+- [Install manifest](https://asantos00.github.io/style-lathe/skill-manifest.json): Machine-readable install paths, entry point, and requirements.
 
-To install in the current project, run `npx skills add https://github.com/asantos00/kinetic-style-forge --skill kinetic-style-forge`. Use the project's configured agent target, or ask the user which target they want if it is unclear. Load the installed `SKILL.md` and ask the user for a visual direction and a behavior to illustrate. Use the ZIP only for offline/manual installation.
+To install in the current project, run `npx skills add https://github.com/asantos00/style-lathe --skill style-lathe`. Use the project's configured agent target, or ask the user which target they want if it is unclear. Load the installed `SKILL.md` and ask the user for a visual direction and a behavior to illustrate. Use the ZIP only for offline/manual installation.
 
 ## See the method
 
-- [Guide and interactive teaching specimens](https://asantos00.github.io/kinetic-style-forge/)
-- [Selected Forge experiments](https://asantos00.github.io/kinetic-style-forge/experiments/)
+- [Guide and interactive teaching specimens](https://asantos00.github.io/style-lathe/)
+- [Selected Style Lathe experiments](https://asantos00.github.io/style-lathe/experiments/)
 
 ## Working rules for agents
 

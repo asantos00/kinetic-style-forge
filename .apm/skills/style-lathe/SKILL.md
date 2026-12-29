@@ -1,12 +1,12 @@
 ---
-name: kinetic-style-forge
-description: Create a standalone interactive illustration skill from an original art direction or rights-cleared references. Use when building a family of drawings that needs a reusable visual grammar, renderer, and interaction rules tested on fresh subjects.
+name: style-lathe
+description: Create a standalone visual skill for a user's brand from its guidelines or an original art direction. Use when a family of interactive illustrations needs reusable drawing rules, a renderer, and tested controls.
 compatibility: Node.js 22+ for the included CLI tools. Optional browser probes use separately installed Playwright and Chromium.
 ---
 
-# Kinetic Style Forge
+# Style Lathe
 
-Your deliverable is a **new standalone child skill** for a coherent family of drawings. The creator does not supply drawing kits, artwork, a default renderer or a particular visual style. Derive a grammar and construction method from the brief. If earlier examples are available, use them as a craftsmanship benchmark or process evidence, never as the answer to an unseen brief. The factory can be applied to different styles; how well any new child works must be tested separately.
+When the user says “create an illustration skill for my brand,” take them from brief to a **new standalone child skill**. Read their brand guidelines or ask for an art direction, the intended placement, and what the visuals should explain. Ask only for creative or scope decisions that need their input. Build, run the tooling, and validate on their behalf; don't make them run commands to do the work. The creator does not supply drawing kits, artwork, a default renderer or a particular visual style. Derive a grammar and construction method from the brief. If earlier examples are available, use them as a craftsmanship benchmark or process evidence, never as the answer to an unseen brief. The factory can be applied to different styles; how well any new child works must be tested separately.
 
 Read `references/method.md` for the method, `references/references.md` before handling images, and `references/validation.md` before claiming repeatability. Use `references/polish.md` as the visual release gate. For editorial explainers, system overviews, component motifs, and before/after comparisons, also read `references/editorial-placement.md`. Choose a renderer that fits the visual grammar; do not make a palette variant of an existing studio. For live figures read `references/gesture-parity.md`. For spatial coherence or unfamiliar subjects use `references/spatial-holdouts.md`; for an entire set or multi-part behavior use `references/family-tests.md`, `references/system-tests.md`, and `references/pipeline-tests.md` as appropriate. Use `references/routing.md` to document where the new skill stops.
 

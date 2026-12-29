@@ -10,12 +10,15 @@ const pack=fileURLToPath(new URL('../scripts/package-creator.mjs',import.meta.ur
 const cli=(file,args,cwd)=>spawnSync(process.execPath,[file,...args],{cwd,encoding:'utf8'});
 
 test('creator-only package works outside the repository and does not ship a drawing kit',async()=>{
- const clean=await mkdtemp(join(tmpdir(),'kinetic-creator-package-'));
+ const clean=await mkdtemp(join(tmpdir(),'style-lathe-creator-package-'));
  try{
-  const pkg=join(clean,'kinetic-style-forge'),child=join(clean,'new-style');
+  const pkg=join(clean,'style-lathe'),child=join(clean,'new-style');
   const build=cli(pack,[pkg],clean);
   assert.equal(build.status,0,build.stderr);
   assert.deepEqual((await readdir(pkg)).sort(),['SKILL.md','references','scripts','templates'].sort());
+  const skill=await readFile(join(pkg,'SKILL.md'),'utf8');
+  assert.match(skill,/^---\nname: style-lathe\n/);
+  assert.match(skill,/^# Style Lathe$/m);
   const contents=await readdir(pkg,{recursive:true});
   assert.ok(contents.every(path=>!/\.webp$|\.png$|(?:^|\/)(?:labs|experiments|models|vendor)(?:\/|$)/.test(path)));
   assert.ok(!contents.includes('scripts/stage-pages-experiments.mjs'),'the showcase builder is not a creator tool');
@@ -47,17 +50,25 @@ test('creator-only package works outside the repository and does not ship a draw
   assert.equal(checked.status,0,checked.stderr);
   assert.match(checked.stdout,/Shape OK \(selected\)/);
   const installer=fileURLToPath(new URL('../pages/install-skill.py',import.meta.url));
-  const zip=join(clean,'creator.zip'), skills=join(clean,'skills');
-  const zipResult=spawnSync('python3',['-m','zipfile','-c',zip,'kinetic-style-forge'],{cwd:clean,encoding:'utf8'});
+  const zip=join(clean,'style-lathe-creator.zip'), skills=join(clean,'skills');
+  const zipResult=spawnSync('python3',['-m','zipfile','-c',zip,'style-lathe'],{cwd:clean,encoding:'utf8'});
   assert.equal(zipResult.status,0,zipResult.stderr);
   const install=()=>spawnSync('python3',[installer,zip,skills],{cwd:clean,encoding:'utf8'});
   const installed=install();
   assert.equal(installed.status,0,installed.stderr);
-  const entry=join(skills,'kinetic-style-forge','SKILL.md');
-  assert.equal(await readFile(entry,'utf8'),await readFile(join(pkg,'SKILL.md'),'utf8'));
+  const entry=join(skills,'style-lathe','SKILL.md');
+  assert.equal(await readFile(entry,'utf8'),skill);
   assert.match(install().stderr,/Installation refused/);
-  assert.equal(await readFile(entry,'utf8'),await readFile(join(pkg,'SKILL.md'),'utf8'));
-  const malformed=spawnSync('python3',['-c',"import sys, zipfile; z=zipfile.ZipFile(sys.argv[1], 'a'); z.writestr('kinetic-style-forge/../escape.txt', 'test'); z.close()",zip],{encoding:'utf8'});
+  assert.equal(await readFile(entry,'utf8'),skill);
+  const otherZip=join(clean,'other-creator.zip');
+  const otherRoot=cli(pack,[join(clean,'other-creator')],clean);
+  assert.equal(otherRoot.status,0,otherRoot.stderr);
+  const otherArchive=spawnSync('python3',['-m','zipfile','-c',otherZip,'other-creator'],{cwd:clean,encoding:'utf8'});
+  assert.equal(otherArchive.status,0,otherArchive.stderr);
+  const wrongRoot=spawnSync('python3',[installer,otherZip,skills],{cwd:clean,encoding:'utf8'});
+  assert.equal(wrongRoot.status,1,wrongRoot.stderr);
+  assert.match(wrongRoot.stderr,/unsafe archive entry: 'other-creator\//);
+  const malformed=spawnSync('python3',['-c',"import sys, zipfile; z=zipfile.ZipFile(sys.argv[1], 'a'); z.writestr('style-lathe/../escape.txt', 'test'); z.close()",zip],{encoding:'utf8'});
   assert.equal(malformed.status,0,malformed.stderr);
   const refused=spawnSync('python3',[installer,zip,join(clean,'new-skills')],{cwd:clean,encoding:'utf8'});
   assert.equal(refused.status,1,refused.stderr);

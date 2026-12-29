@@ -13,6 +13,6 @@ scratch=$(mktemp -d)
 trap 'rm -rf -- "$scratch"' EXIT
 
 cp -- "$repo/pages/"{index.html,style.css,specimens.js,quickstart.md,install.md,llms.txt,skill-manifest.json,install-skill.py} "$site/"
-node "$repo/scripts/package-creator.mjs" "$scratch/kinetic-style-forge"
-(cd "$scratch" && python3 -m zipfile -c "$site/kinetic-style-forge-creator.zip" kinetic-style-forge)
+node "$repo/scripts/package-creator.mjs" "$scratch/style-lathe"
+(cd "$scratch" && python3 -m zipfile -c "$site/style-lathe-creator.zip" style-lathe)
 node "$repo/scripts/stage-pages-experiments.mjs" "$site/experiments"

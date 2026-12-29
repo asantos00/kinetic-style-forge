@@ -13,16 +13,16 @@ This is a draft, not an approved style. Author the child skill, contract, render
 
 1. Fill \`style-contract.json\`, including \`motion.stageEntry\` and \`interactionKinds\` on each playbook. For multiple themes, list distinct names in \`render.themes\`. Set the contract to selected and snapshot the stage entry and all shared renderer, input, preview and capture files before formal preflight. Pass child-relative paths, stage entry first; \`renderer/API.md\` is included automatically:
 
-   \`node <forge>/scripts/check-release.mjs --snapshot-preflight <child-dir> <stage-entry-file> [<other-shared-files> ...]\`
+   \`node <skill-dir>/scripts/check-release.mjs --snapshot-preflight <child-dir> <stage-entry-file> [<other-shared-files> ...]\`
 
    Run each calibration exercise and fill \`eval/interaction-preflight.json\` (see the creator's \`references/interaction-preflight.md\`). Freeze the same files before authoring holdouts:
 
-   \`node <forge>/scripts/check-release.mjs --freeze <child-dir> <stage-entry-file> [<other-shared-files> ...]\`
+   \`node <skill-dir>/scripts/check-release.mjs --freeze <child-dir> <stage-entry-file> [<other-shared-files> ...]\`
 
    This creates \`eval/freeze.json\` once. The contract fingerprint includes all JSON fields except the top-level \`status\`; JSON whitespace and object key order do not matter. Renderer files and the interaction preflight record are hashed byte for byte. Status may move from selected to validated without invalidating the freeze. Keep the old freeze and evidence with the prior version when revising; use a new version and fresh holdouts rather than editing the freeze.
 2. Record at least two calibration cases, with at least one per declared playbook. Give independent authors at least three new written holdout briefs across all declared playbooks, with the frozen rules and API, not peer answers. Keep first-pass notes and misses even if artifacts are later revised; disclose revisions and what authors saw in limitations.
 3. Run browser checks with tools appropriate to your renderer. Inspect the response and intended-size placement. Give reviewers anonymized captures or demos without the brief, expected answer, or style name. Retain the actual blind reports and record positive results for object recognition at rest, readable motion, craft, spatial construction and visible cause/consequence as separate checks; changing pose alone is not causality. Each calibration needs at least one reviewer; each holdout needs two distinct reviewers. Separately, ask at least two blinded reviewers to group the family by shared construction, ideally among distractors. They may also review individual cases.
-4. Review the completed evidence with \`node <forge>/scripts/check-release.mjs <child-dir>\`. A passing gate verifies evidence and metadata, not visual appearance, authenticity of review, or generalization. It does not update the contract or approve a style.
+4. Review the completed evidence with \`node <skill-dir>/scripts/check-release.mjs <child-dir>\`. A passing gate verifies evidence and metadata, not visual appearance, authenticity of review, or generalization. It does not update the contract or approve a style.
 
 ## File format
 

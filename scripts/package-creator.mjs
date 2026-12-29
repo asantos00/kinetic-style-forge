@@ -18,7 +18,7 @@ const items=['SKILL.md',
  'references/spatial-holdouts.md','references/system-tests.md','references/validation.md',
 ];
 // A root SKILL.md would tell APM to deploy the entire repository as one skill.
-const entry=existsSync(join(repo,'SKILL.md'))?'SKILL.md':'forge-skill.md';
+const entry=existsSync(join(repo,'SKILL.md'))?'SKILL.md':'style-lathe-skill.md';
 const files=await Promise.all(items.sort().map(async path=>{
  const source=join(repo,path==='SKILL.md'?entry:path);
  if(!(await lstat(source)).isFile())throw new Error(`Not a regular creator source file: ${path}`);

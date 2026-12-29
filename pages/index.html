@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Create a standalone skill for a coherent family of interactive illustrations. See two specimens and learn how to audition, build and test your own drawing grammar.">
   <meta name="theme-color" content="#f6f4eb">
-  <title>Kinetic Style Forge — Make a skill that draws in one visual language</title>
+  <title>Style Lathe — A factory for illustration styles</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%235034b7' d='M3 9 19 3l10 5v15l-16 6-10-5z'/%3E%3Cpath fill='none' stroke='%23f6f4eb' stroke-width='1.5' d='m3 9 10 5 16-6M13 14v15m6-12 5-2m-5 5 5-2'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="./style.css">
   <script src="./specimens.js" defer></script>
@@ -13,9 +13,9 @@
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header shell" id="top">
-    <a class="brand" href="./" aria-label="Kinetic Style Forge home">
+    <a class="brand" href="./" aria-label="Style Lathe home">
       <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M3 9 19 3l10 5v15l-16 6-10-5z"/><path fill="none" stroke="#f6f4eb" stroke-width="1.5" d="m3 9 10 5 16-6M13 14v15m6-12 5-2m-5 5 5-2"/></svg>
-      Kinetic Style Forge
+      Style Lathe
     </a>
     <nav aria-label="Main">
       <a href="#specimens">Specimens</a>
@@ -28,9 +28,9 @@
   <main id="main">
     <section class="hero shell" aria-labelledby="page-title">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="mark" aria-hidden="true"></span> The illustration-skill factory</p>
+        <p class="eyebrow"><span class="mark" aria-hidden="true"></span> A factory for illustration styles</p>
         <h1 id="page-title">Make a skill that draws in <em>one visual language.</em></h1>
-        <p class="lede">Start with an art direction and a behavior to explain. Build a standalone skill with drawing rules, a renderer, and interaction patterns it can apply to new subjects.</p>
+        <p class="lede">Ask your coding agent to make a visual skill for your brand. It builds a separate skill with drawing rules, a renderer, and controls you can reuse.</p>
         <div class="hero-actions">
           <a class="button primary" href="#install">Install in your agent <span aria-hidden="true">↘</span></a>
           <a class="text-link" href="#styles">See what it can make <span aria-hidden="true">↘</span></a>
@@ -60,9 +60,9 @@
     </section>
 
     <aside class="scope shell" aria-label="Creator scope and method credit">
-      <p><strong>What you get:</strong> The creator skill, templates, scaffolder, and evaluation tools.</p>
-      <p><strong>What you don’t:</strong> An image generator, historical drawing kits, or a guarantee of visual quality.</p>
-      <p class="method-credit"><strong>Method credit:</strong> <a href="https://github.com/lucasmarkes/hairline/blob/034f4bf9902c6adcf3cf39d82f85e6010cb4e094/skills/hairline-create/concepts.md">Hairline by Lucas Marques</a> informed Forge’s approach to recognizable objects, meaningful gestures, and visual review. The <a href="https://github.com/asantos00/kinetic-style-forge/blob/main/references/method.md">pattern breakdown</a> explains what Forge learned from the pinned upstream work. Forge does not include Hairline’s runtime or artwork.</p>
+      <p><strong>What ships:</strong> The creator skill and its tools, not drawing kits.</p>
+      <p><strong>What you make:</strong> A standalone style skill of your own.</p>
+      <p class="method-credit"><strong>Inspired by <a href="https://github.com/lucasmarkes/hairline">Hairline by Lucas Marques</a>:</strong> Motion that shows how things work. <a href="https://github.com/asantos00/style-lathe/blob/main/references/method.md">See what we learned</a>. No Hairline art or runtime is bundled.</p>
     </aside>
 
     <section class="style-showcase section shell" id="styles" aria-labelledby="styles-title">
@@ -71,7 +71,7 @@
           <p class="eyebrow"><span class="section-index">00</span> / From brief to picture</p>
           <h2 id="styles-title">Same method. Different looks.</h2>
         </div>
-        <p>Start with a visual direction, what should move, and where the result will appear. Forge helps turn those inputs into rules a new author can follow. These are authored experiments, not preset filters or finished kits.</p>
+        <p>Each brief produces different drawing rules. These are authored experiments, not filters or bundled kits.</p>
       </div>
       <div class="style-grid">
         <article class="style-card">
@@ -217,13 +217,13 @@
           <p class="eyebrow"><span class="section-index">02</span> / The method</p>
           <h2 id="method-title">From brief to <br>tested skill.</h2>
         </div>
-        <p>Give the creator a visual direction, a placement, and a short list of behaviors. Use original art direction or references you have permission to use. The goal is a rule set another author can follow, not one impressive drawing.</p>
+        <p>The goal is a style another author can use, not a single good drawing.</p>
       </div>
       <ol class="method-list">
-        <li><span class="step-number" aria-hidden="true">01</span><h3>Create the brief</h3><p>Say what should read at rest, what viewers should learn by acting, and where the result will appear. Pick at least two distinct interactions. Specify what’s out of scope.</p></li>
-        <li><span class="step-number" aria-hidden="true">02</span><h3>Audition the grammar</h3><p>Draw the same brief two or three different ways, not in two or three palettes. Compare the rest and answer poses. Pick a direction, then author its camera, marks, renderer, and two original calibration figures.</p></li>
-        <li><span class="step-number" aria-hidden="true">03</span><h3>Preflight and freeze</h3><p>Exercise every promised input kind through the real preview and demo. Check pointer, touch, keyboard, reduced motion, and the actual behavior. For bounded input, prove different ends, hold at the stop, and reverse without wrapping. Freeze the contract, renderer and shared stage after preflight passes.</p></li>
-        <li><span class="step-number" aria-hidden="true">04</span><h3>Run blind holdouts</h3><p>Give fresh authors at least three unseen text briefs covering all promised playbooks, without target art or peer answers. Ask blind readers, without captions, what moved, what caused it, and how the parts fit. Keep first-pass misses. Check the release record and claim only what the evidence supports.</p></li>
+        <li><span class="step-number" aria-hidden="true">01</span><h3>Write the brief</h3><p>Name the visual direction, placement, and action.</p></li>
+        <li><span class="step-number" aria-hidden="true">02</span><h3>Try different constructions</h3><p>Choose drawing rules, not just a palette.</p></li>
+        <li><span class="step-number" aria-hidden="true">03</span><h3>Test and freeze</h3><p>Check that the shared controls do what they promise.</p></li>
+        <li><span class="step-number" aria-hidden="true">04</span><h3>Test unseen subjects</h3><p>Ask blind reviewers what moved and why. Keep the misses.</p></li>
       </ol>
     </section>
 
@@ -232,8 +232,7 @@
         <div>
           <p class="eyebrow"><span class="section-index">03</span> / Measurement</p>
           <h2 id="spatial-title">Measure the places that can break.</h2>
-          <p>Declare the expected projection, overlap order, or contact before you inspect the result. Measure witnesses in the rendered frame or actual renderer at rest, at the answer, and at a risky in-between pose.</p>
-          <p>Use <code>check-spatial.mjs</code> to compare the supplied points, bounds and order, or gaps against those expectations. See <code>references/spatial-holdouts.md</code> in the creator for the evidence format. The tool checks your measurements, not whether the image looks convincing.</p>
+          <p>Test projection, overlap, and contact at rest, in motion, and at the stop. <code>check-spatial.mjs</code> checks measured points and gaps, not how the image looks.</p>
         </div>
         <div class="witness">
           <p class="eyebrow">A / Rail stop witness</p>
@@ -254,18 +253,18 @@
           <p class="eyebrow"><span class="section-index">04</span> / Quick start</p>
           <h2 id="install-title">Make your <br>first draft.</h2>
         </div>
-        <p>Paste the install prompt into your coding agent, or run the standard <code>skills</code> command from your project. You get the creator, not the demo artwork or a default renderer. <a href="./quickstart.md">Read the short guide</a> or <a href="./install.md">see all install options</a>.</p>
+        <p>Paste the prompt into your agent or run the command. <a href="./quickstart.md">Quick start</a> · <a href="./install.md">Other install options</a>.</p>
       </div>
       <div class="install-grid">
         <div class="install-steps">
           <h3>Install from GitHub</h3>
-          <pre><code id="skills-command">npx skills add https://github.com/asantos00/kinetic-style-forge --skill kinetic-style-forge</code></pre>
+          <pre><code id="skills-command">npx skills add https://github.com/asantos00/style-lathe --skill style-lathe</code></pre>
           <button type="button" class="copy-button" data-copy="skills-command" hidden>Copy command</button>
-          <p>Already use APM? Run <code>apm install 'asantos00/kinetic-style-forge#v0.1.0' --target agent-skills</code>. For an offline install, <a href="./kinetic-style-forge-creator.zip" download>download the ZIP</a>.</p>
+          <p>Already use APM? Run <code>apm install 'asantos00/style-lathe#v0.2.0' --target agent-skills</code>. For an offline install, <a href="./style-lathe-creator.zip" download>download the ZIP</a>.</p>
         </div>
         <div class="starter">
           <p class="eyebrow">Paste this into your coding agent</p>
-          <blockquote><p id="agent-prompt">Install the kinetic-style-forge skill from https://github.com/asantos00/kinetic-style-forge into this project using the skills CLI. Use this project’s agent target, or ask me if it isn’t clear. Then load the skill and ask what I want to illustrate and what it should look like.</p></blockquote>
+          <blockquote><p id="agent-prompt">Install Style Lathe from https://github.com/asantos00/style-lathe. Use it to create a reusable illustration skill for my brand. Ask for my brand guidelines and what the visuals should explain, then show me two directions.</p></blockquote>
           <button type="button" class="copy-button" data-copy="agent-prompt" hidden>Copy agent prompt</button>
           <p id="copy-status" class="copy-status" role="status"></p>
         </div>
@@ -274,7 +273,7 @@
   </main>
 
   <footer class="site-footer">
-    <div class="shell footer-layout"><strong>Kinetic Style Forge</strong><span><a href="./llms.txt">LLM guide</a> · <a href="./skill-manifest.json">Install manifest</a></span><a href="#top">Back to top <span aria-hidden="true">↑</span></a></div>
+    <div class="shell footer-layout"><strong>Style Lathe</strong><span><a href="./llms.txt">LLM guide</a> · <a href="./skill-manifest.json">Install manifest</a></span><a href="#top">Back to top <span aria-hidden="true">↑</span></a></div>
   </footer>
 </body>
 </html>

@@ -11,7 +11,7 @@ Check parallelism or vanishing behavior as appropriate, cylinders aligned with t
 Use the optional, dependency-free Node CLI on a calibration object before freeze and on each applicable holdout. Pick where to measure **before** drawing or revising: rest, answer, and at least one intermediate pose where a crossing, order reversal, or contact could fail. Add poses immediately before and after critical events. For discrete or live work, pick an ordered inspection path through the real interaction, and use another file for a different route. The tool does not drive the scene or interpolate between samples.
 
 ```sh
-node <forge>/scripts/check-spatial.mjs <path-to-spatial-evidence.json>
+node <skill-dir>/scripts/check-spatial.mjs <path-to-spatial-evidence.json>
 ```
 
 Declare the expected projection/order/contact independently of the observed values. Get observed points, bounds and ranks from the actual capture/renderer path or by measuring the frame, not from code that just repeats the expected answer. Record how you did it in `source`, with enough detail to find the frame or probe. Preserve the input, verdict and intermediate frames with the browser evidence. The release checker does not run this CLI; it still requires its browser and blind-reader evidence.

@@ -26,10 +26,10 @@ jobs:
         with:
           node-version: '22'
       - name: Stage the public guide, creator-only download and curated showcase
-        run: bash scripts/stage-pages.sh "$RUNNER_TEMP/kinetic-style-forge-pages"
+        run: bash scripts/stage-pages.sh "$RUNNER_TEMP/style-lathe-pages"
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: ${{ runner.temp }}/kinetic-style-forge-pages
+          path: ${{ runner.temp }}/style-lathe-pages
 
   # In the repository's Pages settings, set Source to GitHub Actions.
   deploy:

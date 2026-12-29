@@ -25,12 +25,12 @@ jobs:
           # A root SKILL.md makes APM treat the whole repository as a skill bundle.
           test ! -e SKILL.md
           test ! -L SKILL.md
-          node scripts/package-creator.mjs dist/kinetic-style-forge
-          diff -r --no-dereference dist/kinetic-style-forge .apm/skills/kinetic-style-forge
+          node scripts/package-creator.mjs dist/style-lathe
+          diff -r --no-dereference dist/style-lathe .apm/skills/style-lathe
       - name: Test the curated Pages artifact
         run: node --test pages/experiments/stage-pages-experiments.test.mjs
       - uses: actions/upload-artifact@v4
         with:
-          name: kinetic-style-forge-creator
-          path: dist/kinetic-style-forge/
+          name: style-lathe-creator
+          path: dist/style-lathe/
           if-no-files-found: error
